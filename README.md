@@ -5,7 +5,7 @@ invoices, scans, receipt photos and Italian **FatturaPA** e-invoices into clean 
 re-added, every date is real, VAT numbers, codice fiscale and IBANs pass their check digits, and every value must appear in the
 document. Anything it can't prove is flagged instead of guessed.
 
-**[Get it on Agensi ($12)](https://www.agensi.io/creators/muhammad-shahmeer)** · **[Results page](https://m-shahmeer-kz.github.io/doc-to-data-extractor/)**
+**[Get it on Agensi ($12)](https://www.agensi.io/skills/document-to-data-extractor-invoices-fatturapa-to-csv)** · **[Results page](https://m-shahmeer-kz.github.io/doc-to-data-extractor/)**
 
 This repository is the public showcase: true results, the blind test, the buyer test, example output. The skill itself is sold on Agensi.
 
