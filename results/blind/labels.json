@@ -1,0 +1,566 @@
+{
+ "P": {
+  "p01": {
+   "source_repo": "Securibox/facturx",
+   "source_commit": "2e8c2a6c7136a8098df4b828f31cd51265b86f0f",
+   "source_path": "Securibox.FacturX.Tests/Invoices/EN16931/Facture_F20260031-LE_FOURNISSEUR-POUR-LE_CLIENT_EN_16931.pdf",
+   "source_sha256": "586254802ff01d28f8259e3ac416f1ecc638eb069f489d8b6dc425430a92644e",
+   "truth": {
+    "invoice_number": "F20260031",
+    "issue_date": "2026-01-31",
+    "seller_name": "LE FOURNISSEUR",
+    "seller_vat_id": "FR11123456782",
+    "currency": "EUR",
+    "net_total": "100.80",
+    "vat_total": "7.02",
+    "grand_total": "107.82",
+    "document_type": "invoice"
+   },
+   "notes": {
+    "xml_type_code": "380",
+    "embedded_xml": "factur-x.xml",
+    "amount_due": "107.82",
+    "line_items": 3,
+    "vat_rates": [
+     "0.00",
+     "10.00",
+     "20.00"
+    ]
+   }
+  },
+  "p02": {
+   "source_repo": "ZUGFeRD/corpus",
+   "source_commit": "02d4b5684738cb2d9faac2cec6599dc0e86c16d5",
+   "source_path": "ZUGFeRDv2/correct/intarsys/BASIC/zugferd_2p0_BASIC_Taxifahrt.pdf",
+   "source_sha256": "35279c6b5f3a9d944d74eb04b4f224304a1997b4f9f839e9bed528aa18ced0f8",
+   "truth": {
+    "invoice_number": "TX-471102",
+    "issue_date": "2018-10-30",
+    "seller_name": "Taxiunternehmen TX GmbH",
+    "seller_vat_id": "DE123456789",
+    "currency": "EUR",
+    "net_total": "16.90",
+    "vat_total": "1.18",
+    "grand_total": "18.08",
+    "document_type": "invoice"
+   },
+   "notes": {
+    "xml_type_code": "380",
+    "embedded_xml": "zugferd-invoice.xml",
+    "amount_due": "18.08",
+    "line_items": 2,
+    "vat_rates": [
+     "7"
+    ]
+   }
+  },
+  "p03": {
+   "source_repo": "ZUGFeRD/corpus",
+   "source_commit": "02d4b5684738cb2d9faac2cec6599dc0e86c16d5",
+   "source_path": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Rabatte.pdf",
+   "source_sha256": "b89bb512b6d2fb8d1294f97b5d3aa60c778b0e1a6ee002b7798c4ff622866428",
+   "truth": {
+    "invoice_number": "471102",
+    "issue_date": "2018-06-05",
+    "seller_name": "Lieferant GmbH",
+    "seller_vat_id": "DE123456789",
+    "currency": "EUR",
+    "net_total": "193.77",
+    "vat_total": "21.30",
+    "grand_total": "215.07",
+    "document_type": "invoice"
+   },
+   "notes": {
+    "xml_type_code": "380",
+    "embedded_xml": "zugferd-invoice.xml",
+    "amount_due": "165.07",
+    "line_items": 4,
+    "vat_rates": [
+     "19.00",
+     "7.00"
+    ],
+    "seller_tax_number_non_vat": "201/113/40209",
+    "scoring_note": "Amount due/payable differs from grand total (prepayment); grand_total truth is GrandTotalAmount."
+   }
+  },
+  "p04": {
+   "source_repo": "ZUGFeRD/corpus",
+   "source_commit": "02d4b5684738cb2d9faac2cec6599dc0e86c16d5",
+   "source_path": "ZUGFeRDv2/correct/intarsys/EN16931/zugferd_2p0_EN16931_Miete.pdf",
+   "source_sha256": "55057c1125d84d920006f6ddedb78de07a3a02f2a65aa02e6e06e6eb18a2376f",
+   "truth": {
+    "invoice_number": "9314110911/00/M/00/N",
+    "issue_date": "2018-10-01",
+    "seller_name": "MUSTER-Autovermietung",
+    "seller_vat_id": "DE136695976",
+    "currency": "EUR",
+    "net_total": "286.52",
+    "vat_total": "54.44",
+    "grand_total": "340.96",
+    "document_type": "invoice"
+   },
+   "notes": {
+    "xml_type_code": "387",
+    "embedded_xml": "zugferd-invoice.xml",
+    "amount_due": "340.96",
+    "line_items": 6,
+    "vat_rates": [
+     "19.00"
+    ],
+    "doc_type_note": "TypeCode 387 (rental invoice) = invoice"
+   }
+  },
+  "p05": {
+   "source_repo": "ZUGFeRD/corpus",
+   "source_commit": "02d4b5684738cb2d9faac2cec6599dc0e86c16d5",
+   "source_path": "ZUGFeRDv2/correct/Mustangproject/MustangGnuaccountingBeispielRE-20201121_508.pdf",
+   "source_sha256": "ed0291114a1dae7070fb6c242e217705edccbefc006c750a79e028ddd99ccdb6",
+   "truth": {
+    "invoice_number": "RE-20201121/508",
+    "issue_date": "2020-11-21",
+    "seller_name": "Bei Spiel GmbH",
+    "seller_vat_id": "DE136695976",
+    "currency": "EUR",
+    "net_total": "496.00",
+    "vat_total": "75.04",
+    "grand_total": "571.04",
+    "document_type": "invoice"
+   },
+   "notes": {
+    "xml_type_code": "380",
+    "embedded_xml": "factur-x.xml",
+    "amount_due": "571.04",
+    "line_items": 3,
+    "vat_rates": [
+     "19.00",
+     "7.00"
+    ]
+   }
+  },
+  "p06": {
+   "source_repo": "ZUGFeRD/corpus",
+   "source_commit": "02d4b5684738cb2d9faac2cec6599dc0e86c16d5",
+   "source_path": "ZUGFeRDv1/correct/4s4u/additional-data-sample-1.pdf",
+   "source_sha256": "e42098099b27c0523b11eba460b6164718edcb52f921011f43bd177287f96402",
+   "truth": {
+    "invoice_number": "R87654321012345",
+    "issue_date": "2013-08-06",
+    "seller_name": "MUSTERLIEFERANT GMBH",
+    "seller_vat_id": "DE123456789",
+    "currency": "EUR",
+    "net_total": "448.99",
+    "vat_total": "70.00",
+    "grand_total": "518.99",
+    "document_type": "invoice"
+   },
+   "notes": {
+    "xml_type_code": "380",
+    "embedded_xml": "ZUGFeRD-invoice.xml",
+    "amount_due": "518.99",
+    "line_items": 7,
+    "vat_rates": [
+     "19.00",
+     "7.00"
+    ]
+   }
+  },
+  "p07": {
+   "source_repo": "ZUGFeRD/corpus",
+   "source_commit": "02d4b5684738cb2d9faac2cec6599dc0e86c16d5",
+   "source_path": "ZUGFeRDv2/correct/intarsys/EXTENDED/zugferd_2p0_EXTENDED_Fremdwaehrung.pdf",
+   "source_sha256": "c84b025345046f7b8300db4220d1a35f273b358c2598c9991b281d678e596c0a",
+   "truth": {
+    "invoice_number": "47110815",
+    "issue_date": "2018-10-31",
+    "seller_name": "Rohstoff AG Salzgitter",
+    "seller_vat_id": "DE123456789",
+    "currency": "GBP",
+    "net_total": "858.75",
+    "vat_total": "163.16",
+    "grand_total": "1021.91",
+    "document_type": "invoice"
+   },
+   "notes": {
+    "xml_type_code": "380",
+    "embedded_xml": "zugferd-invoice.xml",
+    "amount_due": "521.91",
+    "line_items": 1,
+    "vat_rates": [
+     "19"
+    ],
+    "scoring_note": "Invoice currency GBP. Page also prints the VAT amount in EUR (183.14, tax currency); truth VAT total is the GBP amount 163.16. Amount due after 500.00 prepayment is 521.91 (not the grand total). Amount due/payable differs from grand total (prepayment); grand_total truth is GrandTotalAmount."
+   }
+  },
+  "p08": {
+   "source_repo": "ZUGFeRD/corpus",
+   "source_commit": "02d4b5684738cb2d9faac2cec6599dc0e86c16d5",
+   "source_path": "ZUGFeRDv2/correct/FNFE-factur-x-examples/Avoir_FR_type381_BASIC.pdf",
+   "source_sha256": "d7bf31284824e3f1c10d24358b944cfefb6fd4fe470d80a13c21b2945aa443f3",
+   "truth": {
+    "invoice_number": "AV-2017-0005",
+    "issue_date": "2017-11-16",
+    "seller_name": "Au bon moulin",
+    "seller_vat_id": "FR11999999998",
+    "currency": "EUR",
+    "net_total": "218.48",
+    "vat_total": "14.99",
+    "grand_total": "233.47",
+    "document_type": "credit_note"
+   },
+   "notes": {
+    "xml_type_code": "381",
+    "embedded_xml": "factur-x.xml",
+    "amount_due": "233.47",
+    "line_items": 2,
+    "vat_rates": [
+     "20.00",
+     "5.50"
+    ],
+    "scoring_note": "Credit note (TypeCode 381). XML amounts are positive; the printed page shows them as negative (-218.48 / -14.99 / -233.47). Accept either sign for amounts."
+   }
+  },
+  "p09": {
+   "source_repo": "Securibox/facturx",
+   "source_commit": "2e8c2a6c7136a8098df4b828f31cd51265b86f0f",
+   "source_path": "Securibox.FacturX.Tests/Invoices/EN16931/Facture_F20260023-LE_FOURNISSEUR-POUR-LE_CLIENT_EN_16931.pdf",
+   "source_sha256": "e340194b514ed7d01dfc7dca60ddc81bbee718756e29830dda227d65fe6de7f0",
+   "truth": {
+    "invoice_number": "F20260023",
+    "issue_date": "2026-01-31",
+    "seller_name": "LE FOURNISSEUR",
+    "seller_vat_id": "FR11123456782",
+    "currency": "EUR",
+    "net_total": "100.00",
+    "vat_total": "4.90",
+    "grand_total": "104.90",
+    "document_type": "invoice"
+   },
+   "notes": {
+    "xml_type_code": "380",
+    "embedded_xml": "factur-x.xml",
+    "amount_due": "104.90",
+    "line_items": 3,
+    "vat_rates": [
+     "0.00",
+     "10.00",
+     "20.00"
+    ]
+   }
+  },
+  "p10": {
+   "source_repo": "Securibox/facturx",
+   "source_commit": "2e8c2a6c7136a8098df4b828f31cd51265b86f0f",
+   "source_path": "Securibox.FacturX.Tests/Invoices/Custom/2023-6013_facture_facturx_en16931.pdf",
+   "source_sha256": "5378c617521eb81f3ca5d2a62ecb3c69e4d9561d73fddb81162efb71442af4bc",
+   "truth": {
+    "invoice_number": "2023-6013",
+    "issue_date": "2023-09-20",
+    "seller_name": "Société Hôtelière du Pacano",
+    "seller_vat_id": "FR40123456824",
+    "currency": "EUR",
+    "net_total": "1245.30",
+    "vat_total": "123.54",
+    "grand_total": "1368.84",
+    "document_type": "invoice"
+   },
+   "notes": {
+    "xml_type_code": "380",
+    "embedded_xml": "factur-x.xml",
+    "amount_due": "915.86",
+    "line_items": 2,
+    "vat_rates": [
+     "0.00",
+     "10.00"
+    ],
+    "scoring_note": "Amount due/payable differs from grand total (prepayment); grand_total truth is GrandTotalAmount."
+   }
+  },
+  "p11": {
+   "source_repo": "ZUGFeRD/corpus",
+   "source_commit": "02d4b5684738cb2d9faac2cec6599dc0e86c16d5",
+   "source_path": "XML-Rechnung/FX/EN16931_Betriebskostenabrechnung.pdf",
+   "source_sha256": "172abe29f3caad5bb2c51650dff823c858b7879b4d17e4a3afb5cb8e989b1fd8",
+   "truth": {
+    "invoice_number": "471102",
+    "issue_date": "2018-03-05",
+    "seller_name": "Grundbesitz GmbH & Co.",
+    "seller_vat_id": "DE136695976",
+    "currency": "EUR",
+    "net_total": "15387.08",
+    "vat_total": "2923.55",
+    "grand_total": "18310.63",
+    "document_type": "invoice"
+   },
+   "notes": {
+    "xml_type_code": "380",
+    "embedded_xml": "factur-x.xml",
+    "amount_due": "502.63",
+    "line_items": 1,
+    "vat_rates": [
+     "19",
+     "19.00"
+    ],
+    "seller_tax_number_non_vat": "201/113/40209",
+    "scoring_note": "Amount due/payable differs from grand total (prepayment); grand_total truth is GrandTotalAmount."
+   }
+  },
+  "p12": {
+   "source_repo": "ZUGFeRD/corpus",
+   "source_commit": "02d4b5684738cb2d9faac2cec6599dc0e86c16d5",
+   "source_path": "ZUGFeRDv2/correct/FNFE-factur-x-examples/Facture_UE_BASICWL.pdf",
+   "source_sha256": "0032df4a6e06d06a8431741d401c349a9ba72d05281451ad50737b56352eacd4",
+   "truth": {
+    "invoice_number": "FA-2017-0008",
+    "issue_date": "2017-11-03",
+    "seller_name": "Au bon moulin",
+    "seller_vat_id": "FR11999999998",
+    "currency": "EUR",
+    "net_total": "2076.76",
+    "vat_total": "0.00",
+    "grand_total": "2076.76",
+    "document_type": "invoice"
+   },
+   "notes": {
+    "xml_type_code": "380",
+    "embedded_xml": "factur-x.xml",
+    "amount_due": "1453.76",
+    "line_items": 0,
+    "vat_rates": [
+     "0.00"
+    ],
+    "scoring_note": "Amount due/payable differs from grand total (prepayment); grand_total truth is GrandTotalAmount."
+   }
+  }
+ },
+ "F": {
+  "f01": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_in/tests/data/IT02780790107_11005.xml",
+   "source_sha256": "1d9128c44a6c735215ad8d9b04186697f5d9d9e77d13aeaabf7cf6705fdbd070",
+   "case_sha256": "a66d317ef6d66e29f206474a03c198f86d068f775e54cbc30411dd59caca62b6",
+   "sdi_should_reject": true,
+   "planted": {
+    "code": "00422",
+    "description": "ImponibileImporto at 22% (36.00) does not match sum of PrezzoTotale at 22% plus cassa contribution (5.00+20.00+1.00=26.00); Imposta was adjusted to 7.92 so it stays consistent with the wrong Imponibile (only 00422 is planted; ImportoTotaleDocumento was left unchanged and is now inconsistent, which is not an SdI reject)",
+    "what": "DatiRiepilogo/ImponibileImporto 26.00 -> 36.00 and DatiRiepilogo/Imposta 5.72 -> 7.92"
+   },
+   "pre_existing_issues": []
+  },
+  "f02": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_out_wt/tests/data/IT06363391001_00015.xml",
+   "source_sha256": "5944b2fbcb49c407913d97fbad49446aa9abc085cfc07f40781aaa155815dcfb",
+   "case_sha256": "5944b2fbcb49c407913d97fbad49446aa9abc085cfc07f40781aaa155815dcfb",
+   "sdi_should_reject": false,
+   "planted": null,
+   "pre_existing_issues": []
+  },
+  "f03": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_in_rc/tests/data/IT01234567890_FPR04.xml",
+   "source_sha256": "736eef46e0c668159f89cc70917f378ddbd39b2275cccd7405fe26a3dff7b16e",
+   "case_sha256": "8627f16229a0ce0657329dd3a72c9a71bbe061322e16794ad02267d19a08fcac",
+   "sdi_should_reject": true,
+   "planted": {
+    "code": "00445",
+    "description": "Generic Natura N6 used without sub-code (not allowed since 1 Jan 2021); changed from N6.1 in both line 2 and DatiRiepilogo",
+    "what": "DettaglioLinee[2]/Natura and DatiRiepilogo[2]/Natura N6.1 -> N6"
+   },
+   "pre_existing_issues": []
+  },
+  "f04": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_in/tests/data/IT01234567890_FPR04.xml",
+   "source_sha256": "a7a12d77ef5bcfbab835edc36c684533c5456a06234c7c502fd40c6f08a970e0",
+   "case_sha256": "a7a12d77ef5bcfbab835edc36c684533c5456a06234c7c502fd40c6f08a970e0",
+   "sdi_should_reject": false,
+   "planted": null,
+   "pre_existing_issues": []
+  },
+  "f05": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_in/tests/data/IT01234567890_FPR08.xml",
+   "source_sha256": "a78ededfba686413882028d47decca80e4cd44ff0e69f27015c0df6c63689dae",
+   "case_sha256": "4434aae9a1a24fd9935d1bf8959c2d61d8879a33e1558545e65c846e4df76f2a",
+   "sdi_should_reject": true,
+   "planted": {
+    "code": "00423",
+    "description": "PrezzoTotale of line 1 (1800.50) does not equal PrezzoUnitario x Quantita (1800.00); difference 0.50 stays within the 1 euro tolerance of the riepilogo check",
+    "what": "DettaglioLinee[NumeroLinea=1]/PrezzoTotale 1800.00 -> 1800.50"
+   },
+   "pre_existing_issues": []
+  },
+  "f06": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_in/tests/data/IT05979361218_012.xml",
+   "source_sha256": "1269f29ecc25bda4c5dc8c01080b023a0aaae1b23fbf179e1eae24ca30e3476e",
+   "case_sha256": "ef32802c59d9f700ced1f011ac2b001e8d15cdd3b49472dfd83bb5363c9ee367",
+   "sdi_should_reject": true,
+   "planted": {
+    "code": "00427",
+    "description": "FormatoTrasmissione FPA12 requires a 6-character CodiceDestinatario; file has 7 characters (UFPQ1OA)",
+    "what": "DatiTrasmissione/CodiceDestinatario UFPQ1O -> UFPQ1OA"
+   },
+   "pre_existing_issues": []
+  },
+  "f07": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_in/tests/data/IT01234567890_FPR07_bill.xml",
+   "source_sha256": "5e1ed0c874547a1e73d684eb98c9fff7da1ffaa689717e8b07cdcb60a02dd67f",
+   "case_sha256": "ce585eec9b093bd9ee674d6099a247a35c0a19a5d153d430e1dd32d41d357437",
+   "sdi_should_reject": true,
+   "planted": {
+    "code": "00400",
+    "description": "Line 3 has AliquotaIVA 0.00 but no Natura (Natura element removed from the line; DatiRiepilogo still has 0.00/N2.2)",
+    "what": "DettaglioLinee[NumeroLinea=3]/Natura N2.2 removed",
+    "possible_secondary_reports": "With Natura removed from line 3, the 0.00 line no longer matches the 0.00/N2.2 riepilogo key; a validator may additionally report 00419/00422. Primary defect is 00400."
+   },
+   "pre_existing_issues": []
+  },
+  "f08": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_in/tests/data/IT05979361218_ripilogoiva.xml",
+   "source_sha256": "22435fc1cb279bdc18a9a5d3460af5c4d4adaa358d910558608d6e218adf7606",
+   "case_sha256": "22435fc1cb279bdc18a9a5d3460af5c4d4adaa358d910558608d6e218adf7606",
+   "sdi_should_reject": false,
+   "planted": null,
+   "pre_existing_issues": []
+  },
+  "f09": {
+   "source_repo": "ZUGFeRD/corpus",
+   "source_commit": "02d4b5684738cb2d9faac2cec6599dc0e86c16d5",
+   "source_branch": "master",
+   "source_path": "fatturaPA/eigor/valid/con-bollo.xml",
+   "source_sha256": "a983057c422b5fffe3eb0f728fd1bae3e788943cdf413612b565a81f51c060de",
+   "case_sha256": "a983057c422b5fffe3eb0f728fd1bae3e788943cdf413612b565a81f51c060de",
+   "sdi_should_reject": false,
+   "planted": null,
+   "pre_existing_issues": []
+  },
+  "f10": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_in/tests/data/ITBNCMRA80A01D548T_20001.xml",
+   "source_sha256": "7fde6f377f27f57f879a9d2d650d2bdec1534879c94973d6b2bd802f12d44725",
+   "case_sha256": "7fde6f377f27f57f879a9d2d650d2bdec1534879c94973d6b2bd802f12d44725",
+   "sdi_should_reject": false,
+   "planted": null,
+   "pre_existing_issues": []
+  },
+  "f11": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_out/tests/data/IT06363391001_00014.xml",
+   "source_sha256": "ae451e1bb82ded7a0a4f4fc5a78f26676263bd4de82c18c540e438f11fbf315a",
+   "case_sha256": "b995783e50fb372f341fa5e174d99e2b9762256dd85da54d968468ef0d21cb17",
+   "sdi_should_reject": true,
+   "planted": {
+    "code": "00403",
+    "description": "Invoice date 2027-10-29 is later than the date of receipt by SdI (selection date 2026-12-08)",
+    "what": "DatiGeneraliDocumento/Data 2021-10-29 -> 2027-10-29"
+   },
+   "pre_existing_issues": []
+  },
+  "f12": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_in/tests/data/IT05979361218_009.xml",
+   "source_sha256": "123b0109fad3c696358b6d559221ce4bf555b420ce8cc04fc1dc5ef4727413a2",
+   "case_sha256": "9743ed2114e7ebf32c4cde94929077ca41255e7888c427c806c26c240da43752",
+   "sdi_should_reject": true,
+   "planted": {
+    "code": "00401",
+    "description": "Line 1 has AliquotaIVA 22.00 and also a Natura (N2.2) - Natura must not be present with a non-zero rate. DatiRiepilogo left as 22.00 without Natura.",
+    "what": "DettaglioLinee[1]: inserted <Natura>N2.2</Natura> after <Ritenuta>SI</Ritenuta>",
+    "possible_secondary_reports": "The 22% line now carries Natura N2.2 while DatiRiepilogo is 22.00 without Natura; a validator may also report 00419/00429. Primary defect is 00401."
+   },
+   "pre_existing_issues": []
+  },
+  "f13": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_in/tests/data/IT08973230967_6zZcm.xml",
+   "source_sha256": "9454b4a23480d68c55a08a98b2e8c26bc706ce96bd2ccb5b9ac50911b84f1f52",
+   "case_sha256": "9454b4a23480d68c55a08a98b2e8c26bc706ce96bd2ccb5b9ac50911b84f1f52",
+   "sdi_should_reject": false,
+   "planted": null,
+   "pre_existing_issues": []
+  },
+  "f14": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_in/tests/data/IT03309970733_VATG1.xml",
+   "source_sha256": "c51b557b116d43f110cbf705c8f5dd166154da2b15a2068169ab0a75ca31009c",
+   "case_sha256": "13d9548099c3763e46616ae94a70a219052d8a2f96d1aa514e9310e6a8147979",
+   "sdi_should_reject": true,
+   "planted": {
+    "code": "00421",
+    "description": "Imposta in DatiRiepilogo does not equal AliquotaIVA x ImponibileImporto / 100 (22% of 1173.60 = 258.19, file says 268.19)",
+    "what": "DatiBeniServizi/DatiRiepilogo/Imposta 258.19 -> 268.19"
+   },
+   "pre_existing_issues": []
+  },
+  "f15": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_out/tests/data/IT06363391001_00003.xml",
+   "source_sha256": "759f23506fb0b76fb665afa1545826d6ccf5aef1b13cc32b834cc5820024fd15",
+   "case_sha256": "a9fb825e803e66a57f16a0c4a7937e10cc518a2d42de5101a9a024e07cb8cdc6",
+   "sdi_should_reject": true,
+   "planted": {
+    "code": "00305",
+    "description": "Seller (CedentePrestatore) partita IVA 06363391002 has an invalid check digit (correct: 06363391001) -> registry reject (00305 / 00301 family); IdTrasmittente left as 06363391001",
+    "what": "CedentePrestatore/DatiAnagrafici/IdFiscaleIVA/IdCodice 06363391001 -> 06363391002",
+    "accepted_codes": [
+     "00305",
+     "00301",
+     "00300"
+    ]
+   },
+   "pre_existing_issues": []
+  },
+  "f16": {
+   "source_repo": "OCA/l10n-italy",
+   "source_commit": "3aa62a911dc4ca7bb1ef21bc397b5fe3cd4d4371",
+   "source_branch": "branch 16.0",
+   "source_path": "l10n_it_fatturapa_out/tests/data/IT06363391001_00002.xml",
+   "source_sha256": "9b5ae32008dc4ef5633c4a07e06829807a3ea1368a7bdc0500584b40ea2c33ba",
+   "case_sha256": "2736e542c9721bd9971b9c09f5ee8be30fb602573ff1e60c15964d8c6ad206e1",
+   "sdi_should_reject": true,
+   "planted": {
+    "code": "00419",
+    "description": "Line 2 now has AliquotaIVA 10.00 but there is no DatiRiepilogo block for 10.00. Unavoidable side effect: the 22% riepilogo (14.00) no longer matches its lines (10.00), i.e. 00422 would also fire.",
+    "what": "DettaglioLinee[NumeroLinea=2]/AliquotaIVA 22.00 -> 10.00",
+    "possible_secondary_reports": "Changing the line rate also leaves the 22% DatiRiepilogo Imponibile (14.00) 4.00 above its lines (10.00), so 00422 may also be reported; either counts as catching."
+   },
+   "pre_existing_issues": []
+  }
+ },
+ "meta": {
+  "created": "2026-12-08",
+  "selector": "independent case selector agent",
+  "today_for_date_checks": "2026-12-08"
+ }
+}

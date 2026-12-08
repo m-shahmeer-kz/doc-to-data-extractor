@@ -1,0 +1,502 @@
+{
+ "P": {
+  "p01": {
+   "fields": {
+    "invoice_number": {
+     "value": "F20260031",
+     "flag": "confident"
+    },
+    "issue_date": {
+     "value": "2026-01-31",
+     "flag": "confident"
+    },
+    "supplier_name": {
+     "value": "LE FOURNISSEUR",
+     "flag": "review"
+    },
+    "supplier_vat_id": {
+     "value": "FR11123456782",
+     "flag": "review"
+    },
+    "currency": {
+     "value": "EUR",
+     "flag": "confident"
+    },
+    "net_total": {
+     "value": "100.80",
+     "flag": "confident"
+    },
+    "vat_total": {
+     "value": "7.02",
+     "flag": "confident"
+    },
+    "total": {
+     "value": "107.82",
+     "flag": "confident"
+    }
+   }
+  },
+  "p02": {
+   "fields": {
+    "invoice_number": {
+     "value": "TX-471102",
+     "flag": "confident"
+    },
+    "issue_date": {
+     "value": "2018-10-30",
+     "flag": "confident"
+    },
+    "supplier_name": {
+     "value": "Taxiunternehmen TX GmbH",
+     "flag": "confident"
+    },
+    "supplier_vat_id": {
+     "value": "DE123456789",
+     "flag": "review"
+    },
+    "currency": {
+     "value": "EUR",
+     "flag": "confident"
+    },
+    "net_total": {
+     "value": "16.90",
+     "flag": "confident"
+    },
+    "vat_total": {
+     "value": "1.18",
+     "flag": "confident"
+    },
+    "total": {
+     "value": "18.08",
+     "flag": "confident"
+    }
+   }
+  },
+  "p03": {
+   "fields": {
+    "invoice_number": {
+     "value": "471102",
+     "flag": "confident"
+    },
+    "issue_date": {
+     "value": "2018-06-05",
+     "flag": "confident"
+    },
+    "supplier_name": {
+     "value": "Lieferant GmbH",
+     "flag": "confident"
+    },
+    "supplier_vat_id": {
+     "value": "DE123456789",
+     "flag": "review"
+    },
+    "currency": {
+     "value": "EUR",
+     "flag": "confident"
+    },
+    "net_total": {
+     "value": "193.77",
+     "flag": "confident"
+    },
+    "vat_total": {
+     "value": "21.30",
+     "flag": "confident"
+    },
+    "total": {
+     "value": "215.07",
+     "flag": "confident"
+    }
+   }
+  },
+  "p04": {
+   "fields": {
+    "invoice_number": {
+     "value": "9314110911/00/M/00/N",
+     "flag": "confident"
+    },
+    "issue_date": {
+     "value": "2018-10-01",
+     "flag": "confident"
+    },
+    "supplier_name": {
+     "value": "MUSTER-Autovermietung GMBH",
+     "flag": "review"
+    },
+    "supplier_vat_id": {
+     "value": "DE136695976",
+     "flag": "confident"
+    },
+    "currency": {
+     "value": "EUR",
+     "flag": "confident"
+    },
+    "net_total": {
+     "value": "286.52",
+     "flag": "confident"
+    },
+    "vat_total": {
+     "value": "54.44",
+     "flag": "confident"
+    },
+    "total": {
+     "value": "340.96",
+     "flag": "confident"
+    }
+   }
+  },
+  "p05": {
+   "fields": {
+    "invoice_number": {
+     "value": "RE-20201121/508",
+     "flag": "confident"
+    },
+    "issue_date": {
+     "value": "2020-11-21",
+     "flag": "confident"
+    },
+    "supplier_name": {
+     "value": "Bei Spiel GmbH",
+     "flag": "confident"
+    },
+    "supplier_vat_id": {
+     "value": "DE136695976",
+     "flag": "confident"
+    },
+    "currency": {
+     "value": "EUR",
+     "flag": "confident"
+    },
+    "net_total": {
+     "value": "496.00",
+     "flag": "confident"
+    },
+    "vat_total": {
+     "value": "75.04",
+     "flag": "confident"
+    },
+    "total": {
+     "value": "571.04",
+     "flag": "confident"
+    }
+   }
+  },
+  "p06": {
+   "fields": {
+    "invoice_number": {
+     "value": "R87654321012345",
+     "flag": "confident"
+    },
+    "issue_date": {
+     "value": "2013-08-06",
+     "flag": "confident"
+    },
+    "supplier_name": {
+     "value": "MUSTERLIEFERANT GMBH",
+     "flag": "confident"
+    },
+    "supplier_vat_id": {
+     "value": "DE123456789",
+     "flag": "review"
+    },
+    "currency": {
+     "value": "EUR",
+     "flag": "confident"
+    },
+    "net_total": {
+     "value": "448.99",
+     "flag": "confident"
+    },
+    "vat_total": {
+     "value": "70.00",
+     "flag": "confident"
+    },
+    "total": {
+     "value": "518.99",
+     "flag": "confident"
+    }
+   }
+  },
+  "p07": {
+   "fields": {
+    "invoice_number": {
+     "value": "47110815",
+     "flag": "confident"
+    },
+    "issue_date": {
+     "value": "2018-10-31",
+     "flag": "confident"
+    },
+    "supplier_name": {
+     "value": "Rohstoff AG Salzgitter",
+     "flag": "confident"
+    },
+    "supplier_vat_id": {
+     "value": "DE123456789",
+     "flag": "review"
+    },
+    "currency": {
+     "value": "GBP",
+     "flag": "review"
+    },
+    "net_total": {
+     "value": "858.75",
+     "flag": "confident"
+    },
+    "vat_total": {
+     "value": "163.16",
+     "flag": "review"
+    },
+    "total": {
+     "value": "1021.91",
+     "flag": "confident"
+    }
+   }
+  },
+  "p08": {
+   "fields": {
+    "invoice_number": {
+     "value": "AV-2017-0005",
+     "flag": "confident"
+    },
+    "issue_date": {
+     "value": "2017-11-16",
+     "flag": "confident"
+    },
+    "supplier_name": {
+     "value": "Au bon moulin SARL",
+     "flag": "confident"
+    },
+    "supplier_vat_id": {
+     "value": "FR11999999998",
+     "flag": "confident"
+    },
+    "currency": {
+     "value": "EUR",
+     "flag": "confident"
+    },
+    "net_total": {
+     "value": "-218.48",
+     "flag": "review"
+    },
+    "vat_total": {
+     "value": "-14.99",
+     "flag": "review"
+    },
+    "total": {
+     "value": "-233.47",
+     "flag": "review"
+    }
+   }
+  },
+  "p09": {
+   "fields": {
+    "invoice_number": {
+     "value": "F20260023",
+     "flag": "confident"
+    },
+    "issue_date": {
+     "value": "2026-01-31",
+     "flag": "confident"
+    },
+    "supplier_name": {
+     "value": "LE FOURNISSEUR",
+     "flag": "review"
+    },
+    "supplier_vat_id": {
+     "value": "FR11123456782",
+     "flag": "review"
+    },
+    "currency": {
+     "value": "EUR",
+     "flag": "confident"
+    },
+    "net_total": {
+     "value": "100.00",
+     "flag": "confident"
+    },
+    "vat_total": {
+     "value": "4.90",
+     "flag": "confident"
+    },
+    "total": {
+     "value": "104.90",
+     "flag": "confident"
+    }
+   }
+  },
+  "p10": {
+   "fields": {
+    "invoice_number": {
+     "value": "2023-6013",
+     "flag": "confident"
+    },
+    "issue_date": {
+     "value": "2023-09-20",
+     "flag": "confident"
+    },
+    "supplier_name": {
+     "value": "Société Hôtelière du Pacano",
+     "flag": "confident"
+    },
+    "supplier_vat_id": {
+     "value": "FR40123456824",
+     "flag": "confident"
+    },
+    "currency": {
+     "value": "EUR",
+     "flag": "confident"
+    },
+    "net_total": {
+     "value": "1245.30",
+     "flag": "confident"
+    },
+    "vat_total": {
+     "value": "123.54",
+     "flag": "confident"
+    },
+    "total": {
+     "value": "1368.84",
+     "flag": "review"
+    }
+   }
+  },
+  "p11": {
+   "fields": {
+    "invoice_number": {
+     "value": "471102",
+     "flag": "confident"
+    },
+    "issue_date": {
+     "value": "2018-03-05",
+     "flag": "confident"
+    },
+    "supplier_name": {
+     "value": "Grundbesitz GmbH & Co.",
+     "flag": "confident"
+    },
+    "supplier_vat_id": {
+     "value": "DE136695976",
+     "flag": "confident"
+    },
+    "currency": {
+     "value": "EUR",
+     "flag": "confident"
+    },
+    "net_total": {
+     "value": "15387.08",
+     "flag": "confident"
+    },
+    "vat_total": {
+     "value": "2923.55",
+     "flag": "confident"
+    },
+    "total": {
+     "value": "18310.63",
+     "flag": "confident"
+    }
+   }
+  },
+  "p12": {
+   "fields": {
+    "invoice_number": {
+     "value": "FA-2017-0008",
+     "flag": "confident"
+    },
+    "issue_date": {
+     "value": "2017-11-03",
+     "flag": "review"
+    },
+    "supplier_name": {
+     "value": "Au bon moulin SARL",
+     "flag": "confident"
+    },
+    "supplier_vat_id": {
+     "value": "FR11999999998",
+     "flag": "confident"
+    },
+    "currency": {
+     "value": "EUR",
+     "flag": "confident"
+    },
+    "net_total": {
+     "value": "2076.76",
+     "flag": "confident"
+    },
+    "vat_total": {
+     "value": "0.00",
+     "flag": "confident"
+    },
+    "total": {
+     "value": "2076.76",
+     "flag": "confident"
+    }
+   }
+  }
+ },
+ "F": {
+  "f01": {
+   "verdict": "reject",
+   "reasons": "00422: DatiRiepilogo 22% ImponibileImporto 36.00 but lines (5.00+20.00) + cassa contribution 1.00 = 26.00 (difference > 1 EUR tolerance). Imposta 7.92 is consistent with the wrong base."
+  },
+  "f02": {
+   "verdict": "accept",
+   "reasons": "Schema-valid; ritenute RT02/RT04 present for line with Ritenuta=SI; cassa TC07 at 0% with Natura N2.2 summarised; 22% and N2.2 riepiloghi consistent; CodiceDestinatario 0000000 + PEC is allowed; IDs pass checksum. (ImportoTotaleDocumento 12.20 does not equal 13.03 but SdI does not check it.)"
+  },
+  "f03": {
+   "verdict": "reject",
+   "reasons": "00445: line 2 and its DatiRiepilogo use the generic Natura code N6, no longer accepted since 1 Jan 2021 (must be N6.1-N6.9)."
+  },
+  "f04": {
+   "verdict": "reject",
+   "reasons": "00200: XSD violation - DatiGeneraliDocumento/Data is '2019-02-15 ' with a trailing space, not a valid xs:date (DataFatturaType)."
+  },
+  "f05": {
+   "verdict": "reject",
+   "reasons": "00423: line 1 PrezzoTotale 1800.50 differs from PrezzoUnitario x Quantita (1800.00, Quantita absent = 1) by more than 0.01."
+  },
+  "f06": {
+   "verdict": "reject",
+   "reasons": "00427: FormatoTrasmissione FPA12 (PA invoice) requires a 6-character IPA office code but CodiceDestinatario 'UFPQ1OA' has 7 characters."
+  },
+  "f07": {
+   "verdict": "reject",
+   "reasons": "00400: line 3 has AliquotaIVA 0.00 without Natura (consequently also 00444 - line rate/nature combo not matched in DatiRiepilogo, which declares N2.2)."
+  },
+  "f08": {
+   "verdict": "accept",
+   "reasons": "Schema-valid; line totals, 22% riepilogo (164.46 -> 36.18) and N1 riepilogo consistent; IDs pass checksum. Residual risk only: cedente P.IVA 39768960237 differs from the one this seller uses elsewhere and its registration in Anagrafe Tributaria (00301) cannot be verified offline."
+  },
+  "f09": {
+   "verdict": "accept",
+   "reasons": "Schema-valid FPA12 with 6-char office code; N1/N4 riepiloghi match lines; bollo virtuale declared; third-party issuer (TZ) data valid; all IDs pass checksum."
+  },
+  "f10": {
+   "verdict": "accept",
+   "reasons": "Schema-valid; ritenuta RT01 present for lines with Ritenuta=SI; cassa TC01 4% included in 22% base (115.00+4.60=119.60, VAT 26.31 correct); CodiceDestinatario 0000000 + PEC allowed. (Due date before invoice date is not an SdI check.)"
+  },
+  "f11": {
+   "verdict": "reject",
+   "reasons": "00403: invoice Data 2027-10-29 is later than the reception date (2026-12-08)."
+  },
+  "f12": {
+   "verdict": "reject",
+   "reasons": "00401: line 1 has Natura N2.2 together with AliquotaIVA 22.00 (also 00444: line combo 22%/N2.2 not present in DatiRiepilogo)."
+  },
+  "f13": {
+   "verdict": "accept",
+   "reasons": "Schema-valid; line discount 24.51-1.23=23.28 correct; riepilogo 23.27 with Arrotondamento -0.01 within tolerance, VAT 5.12 correct; third-party issuer TZ; IDs pass checksum."
+  },
+  "f14": {
+   "verdict": "reject",
+   "reasons": "00421: DatiRiepilogo Imposta 268.19 but 1173.60 x 22% = 258.19. Also cedente CodiceFiscale MRORSS90E25B111T has an invalid check character (expected K) - would also fail the cedente fiscal-code validity check."
+  },
+  "f15": {
+   "verdict": "reject",
+   "reasons": "00301: CedentePrestatore IdFiscaleIVA IT06363391002 is not a valid partita IVA (check digit fails; expected ...1001)."
+  },
+  "f16": {
+   "verdict": "reject",
+   "reasons": "00419: line 2 has AliquotaIVA 10.00 but there is no DatiRiepilogo for 10%; also 00422: 22% ImponibileImporto 14.00 vs line total 10.00."
+  }
+ }
+}

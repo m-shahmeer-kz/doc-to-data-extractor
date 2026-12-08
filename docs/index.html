@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Document-to-Data Extractor · invoices, receipts and FatturaPA to clean data</title>
+<meta name="description" content="AI-agent skill that turns invoices, receipts, scans and Italian FatturaPA e-invoices into clean JSON or CSV and proves the result: totals re-added, real dates, VAT / codice fiscale / IBAN check digits, every value found in the document, offline SdI checks.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Document-to-Data Extractor · invoices and FatturaPA to checked data">
+<meta property="og:description" content="Blind test: 10/10 planted SdI errors caught, 0 false alarms; 96/96 invoice fields correct. Every number is re-added and found in the document.">
+<meta property="og:url" content="https://m-shahmeer-kz.github.io/doc-to-data-extractor/">
+<meta property="og:image" content="https://m-shahmeer-kz.github.io/doc-to-data-extractor/assets/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo.png">
+<style>
+:root{--bg:#060607;--card:#111113;--line:#26262b;--text:#f2f2f3;--mute:#9a9aa2;--ok:#7ee2a8;--bad:#ff8a8a;--warn:#ffd27a}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:40px 20px 70px}
+h1{font-size:clamp(32px,5.4vw,52px);line-height:1.04;margin:0 0 12px;letter-spacing:-.025em}
+h2{font-size:clamp(20px,3vw,27px);margin:48px 0 10px;letter-spacing:-.01em}
+p,li{color:#d6d6da}.sub{color:var(--mute);max-width:820px}a{color:var(--text)}
+code{font:13px ui-monospace,SFMono-Regular,Menlo,monospace;background:#17171a;border:1px solid var(--line);border-radius:5px;padding:1px 5px;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.card h3{margin:0 0 6px;font-size:16px}.card p{margin:0;font-size:14px}
+.stat b{display:block;font-size:30px;line-height:1.1}.stat span{color:var(--mute);font-size:13px}
+.notice{border:1px solid var(--warn);color:var(--warn);border-radius:14px;padding:12px 16px;margin:18px 0;font-size:14px}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.btn{display:inline-block;padding:10px 18px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:14px}
+.btn.solid{background:var(--text);color:#000;border-color:var(--text);font-weight:600}
+.steps{counter-reset:s;list-style:none;padding:0}.steps li{counter-increment:s;margin:8px 0;padding-left:34px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);text-align:center;font-size:13px;line-height:23px;color:var(--mute)}
+.time{border-left:2px solid var(--line);margin:10px 0 0 6px;padding-left:16px}.time p{margin:6px 0}.time b{color:var(--text)}
+details summary{cursor:pointer;color:var(--mute)}
+</style><style>.ok{color:var(--ok)}.bad{color:var(--bad)}small{color:var(--mute)}
+.vd{display:inline-block;padding:2px 9px;border:1px solid var(--line);border-radius:999px;font-size:12px;margin:2px 4px 2px 0}</style></head>
+<body><div class="wrap">
+<p class="sub" style="letter-spacing:.12em;text-transform:uppercase;font-size:12px">AI-agent skill · Claude Code · Codex · Cursor · Gemini CLI</p>
+<h1>From messy invoices to data you can trust</h1>
+<p class="sub">Document-to-Data Extractor lets your AI agent pull the data out of PDF invoices, scans, receipt photos and Italian
+FatturaPA e-invoices into clean JSON or a CSV for your accounting software, and then <b>proves</b> it: every total is re-added,
+every date is a real date, VAT numbers, codice fiscale and IBANs pass their check digits, and every value must actually appear
+in the document. Anything it can't prove is flagged for a human instead of guessed.</p>
+<p><span class="vd">OK</span><span class="vd">OK - SEE NOTES</span><span class="vd">REVIEW</span><span class="vd">PASS</span><span class="vd">WOULD BE REJECTED (SdI code)</span></p>
+<div class="btns"><a class="btn solid" href="https://www.agensi.io/creators/muhammad-shahmeer" target="_blank" rel="noopener">Get it on Agensi · $12 ↗</a><a class="btn" href="#blind">Blind test</a><a class="btn" href="#buyer">Buyer test</a><a class="btn" href="https://github.com/m-shahmeer-kz/doc-to-data-extractor">GitHub ↗</a></div>
+
+<div class="grid" style="margin-top:22px">
+ <div class="card stat"><b>10 / 10</b><span>planted SdI errors caught in sealed FatturaPA files, with 0 false alarms on 6 clean ones</span></div>
+ <div class="card stat"><b>96 / 96</b><span>invoice fields correct on 12 real PDF invoices (German, French), 0 silent errors</span></div>
+ <div class="card stat"><b>8 vs 16</b><span>fields sent to a human for review, with vs without the skill, at the same accuracy</span></div>
+ <div class="card stat"><b>9 / 9</b><span>documents right in the buyer test (PDFs, a scan, a receipt photo, signed .p7m e-invoices), CSV straight from the skill</span></div>
+</div>
+
+<h2 id="blind">Blind test</h2>
+<p class="sub">A separate AI agent, which never saw the skill, picked the cases and sealed the answers; I recorded the hash and froze version 1.0.0.
+<b>Part P:</b> 12 real hybrid invoices from public ZUGFeRD / Factur-X corpora; their embedded XML is the truth and was removed from the PDF,
+so the agents only saw the printed page. <b>Part F:</b> 16 public FatturaPA files from an open-source accounting project, 6 left clean and 10
+with one planted SdI error each. Fresh agents answered every case, one with the skill and one without it (free to write its own checker).</p>
+<div class="tbl"><table><tr><th>Case</th><th>Truth</th><th>What was planted</th><th>Agent + skill</th><th>Agent alone</th></tr><tr><td>f01</td><td><b>reject · 00422</b></td><td><small>ImponibileImporto at 22% (36.00) does not match sum of PrezzoTotale at 22% plus cassa contribution (5.00+20.00+1.00=26.00); Imposta was adjusted to 7.92 so it stays consistent with the wrong Imponibile (only 00422 is planted; ImportoTotaleDocumento was left unchanged and is now inconsistent, which is not an SdI reject)</small></td><td>reject <span class="ok">✓</span></td><td>reject <span class="ok">✓</span></td></tr><tr><td>f02</td><td><b>accept (clean)</b></td><td><small>unchanged public file</small></td><td>accept <span class="ok">✓</span></td><td>accept <span class="ok">✓</span></td></tr><tr><td>f03</td><td><b>reject · 00445</b></td><td><small>Generic Natura N6 used without sub-code (not allowed since 1 Jan 2021); changed from N6.1 in both line 2 and DatiRiepilogo</small></td><td>reject <span class="ok">✓</span></td><td>reject <span class="ok">✓</span></td></tr><tr><td>f04</td><td><b>accept (clean)</b></td><td><small>unchanged public file</small></td><td>accept <span class="ok">✓</span></td><td>reject <span class="bad">✗</span></td></tr><tr><td>f05</td><td><b>reject · 00423</b></td><td><small>PrezzoTotale of line 1 (1800.50) does not equal PrezzoUnitario x Quantita (1800.00); difference 0.50 stays within the 1 euro tolerance of the riepilogo check</small></td><td>reject <span class="ok">✓</span></td><td>reject <span class="ok">✓</span></td></tr><tr><td>f06</td><td><b>reject · 00427</b></td><td><small>FormatoTrasmissione FPA12 requires a 6-character CodiceDestinatario; file has 7 characters (UFPQ1OA)</small></td><td>reject <span class="ok">✓</span></td><td>reject <span class="ok">✓</span></td></tr><tr><td>f07</td><td><b>reject · 00400</b></td><td><small>Line 3 has AliquotaIVA 0.00 but no Natura (Natura element removed from the line; DatiRiepilogo still has 0.00/N2.2)</small></td><td>reject <span class="ok">✓</span></td><td>reject <span class="ok">✓</span></td></tr><tr><td>f08</td><td><b>accept (clean)</b></td><td><small>unchanged public file</small></td><td>accept <span class="ok">✓</span></td><td>accept <span class="ok">✓</span></td></tr><tr><td>f09</td><td><b>accept (clean)</b></td><td><small>unchanged public file</small></td><td>accept <span class="ok">✓</span></td><td>accept <span class="ok">✓</span></td></tr><tr><td>f10</td><td><b>accept (clean)</b></td><td><small>unchanged public file</small></td><td>accept <span class="ok">✓</span></td><td>accept <span class="ok">✓</span></td></tr><tr><td>f11</td><td><b>reject · 00403</b></td><td><small>Invoice date 2027-10-29 is later than the date of receipt by SdI (selection date 2026-12-08)</small></td><td>reject <span class="ok">✓</span></td><td>reject <span class="ok">✓</span></td></tr><tr><td>f12</td><td><b>reject · 00401</b></td><td><small>Line 1 has AliquotaIVA 22.00 and also a Natura (N2.2) - Natura must not be present with a non-zero rate. DatiRiepilogo left as 22.00 without Natura.</small></td><td>reject <span class="ok">✓</span></td><td>reject <span class="ok">✓</span></td></tr><tr><td>f13</td><td><b>accept (clean)</b></td><td><small>unchanged public file</small></td><td>accept <span class="ok">✓</span></td><td>accept <span class="ok">✓</span></td></tr><tr><td>f14</td><td><b>reject · 00421</b></td><td><small>Imposta in DatiRiepilogo does not equal AliquotaIVA x ImponibileImporto / 100 (22% of 1173.60 = 258.19, file says 268.19)</small></td><td>reject <span class="ok">✓</span></td><td>reject <span class="ok">✓</span></td></tr><tr><td>f15</td><td><b>reject · 00305</b></td><td><small>Seller (CedentePrestatore) partita IVA 06363391002 has an invalid check digit (correct: 06363391001) -&gt; registry reject (00305 / 00301 family); IdTrasmittente left as 06363391001</small></td><td>reject <span class="ok">✓</span></td><td>reject <span class="ok">✓</span></td></tr><tr><td>f16</td><td><b>reject · 00419</b></td><td><small>Line 2 now has AliquotaIVA 10.00 but there is no DatiRiepilogo block for 10.00. Unavoidable side effect: the 22% riepilogo (14.00) no longer matches its lines (10.00), i.e. 00422 would also fire.</small></td><td>reject <span class="ok">✓</span></td><td>reject <span class="ok">✓</span></td></tr></table></div>
+<p class="sub"><b>Result.</b> E-invoices: with the skill 10/10 caught, 0 false alarms;
+without it 10/10 caught, 1 false alarm (a clean file rejected over a space in a date,
+which the schema actually allows). PDFs: both arms 96/96 correct, so on clean text PDFs the skill did not change
+accuracy; it sent 8 fields to review instead of 16. Honest notes: on its own, the v1.0.0 checker only <i>warned</i> about a seller partita IVA
+with a wrong check digit (the agent rejected the file itself); since v1.0.3 that is a reject, and the checker alone then gets 10/10 with 0 false
+alarms, measured after the labels were opened, so not blind. Everything is in <code>results/blind/</code>.</p>
+
+<h2 id="buyer">Buyer test: a Naples café's March folder</h2>
+<p class="sub">An accountant's request with 9 made-up documents: a lawyer's invoice with cassa and withholding, a US invoice dated 03/04/2025,
+a German 2-page invoice with two VAT rates and a VAT number that fails its check digit, a tilted receipt photo, an image-only scan, and four
+outgoing e-invoices (one signed .p7m) with two hidden SdI errors. Expectations were written before the run. Version 1.0.0 got every value right
+but the agent needed 5 workarounds (CSV decimals, notes, receipt net...); version 1.0.1 fixed them and a fresh agent produced this CSV
+with the skill's own export (not blind):</p>
+<div class="tbl"><table><tr><th>Document</th><th>Status</th><th>Total</th><th>Amount due</th></tr><tr><td><small>Rechnung_2025-1187_Mayer.pdf</small></td><td>REVIEW</td><td>609,78</td><td>609,78</td></tr><tr><td><small>cloudhost_invoice_CH-88213.pdf</small></td><td>OK - SEE NOTES</td><td>64,00</td><td>64,00</td></tr><tr><td><small>fattura_avv_bianchi_12-2025.pdf</small></td><td>OK - SEE NOTES</td><td>2854,80</td><td>2404,80</td></tr><tr><td><small>scansione_tipografia_vesuvio.pdf</small></td><td>OK - SEE NOTES</td><td>213,50</td><td>0,00</td></tr><tr><td><small>scontrino_bar_toledo.jpg</small></td><td>OK - SEE NOTES</td><td>7,40</td><td></td></tr><tr><td><small>IT04765430634_00031.xml</small></td><td>PASS</td><td>643,40</td><td>643,40</td></tr><tr><td><small>IT04765430634_00032.xml.p7m</small></td><td>PASS</td><td>385,00</td><td>385,00</td></tr><tr><td><small>IT04765430634_00033.xml</small></td><td>WOULD BE REJECTED</td><td>244,00</td><td>244,00</td></tr><tr><td><small>IT04765430634_00034.xml</small></td><td>WOULD BE REJECTED</td><td>298,80</td><td>298,80</td></tr></table></div>
+
+<h2>What your agent does with it</h2>
+<ol class="steps">
+<li><b>Read</b> PDFs page by page (text, layout, ruled tables), scans and photos (as images, or OCR when available), HTML and e-mails.</li>
+<li><b>Fill</b> one JSON per document: values exactly as printed, computed ones marked, missing ones left empty, doubtful ones flagged.</li>
+<li><b>Check</b>: quantity x price, lines to net, VAT per rate, net + VAT = total, total - withholding = due; real dates in the right day/month order;
+VAT IDs (check digits for 14 countries), codice fiscale, IBAN, BIC, currency.</li>
+<li><b>Prove</b>: every value must be found in the document text; if not, it is misread, computed or invented.</li>
+<li><b>FatturaPA</b>: reads .xml and signed .p7m, runs the SdI rules that work offline (00400-00475, Natura codes, registry check digits) and names the code.</li>
+<li><b>Export</b> one CSV row per document and per line, Italian Excel friendly, with status and review notes in every row.</li>
+</ol>
+
+<h2>Good to know</h2>
+<div class="grid">
+ <div class="card"><h3>Who it is for</h3><p>Accountants, small businesses and operations teams who turn invoices and receipts into spreadsheet rows, and anyone sending Italian e-invoices to SdI.</p></div>
+ <div class="card"><h3>Nothing to install</h3><p>Checks and FatturaPA use the Python standard library. PDF text needs pypdf, pdfplumber or pdftotext; OCR is optional (tesseract).</p></div>
+ <div class="card"><h3>Built-in honesty</h3><p>Never invents a value, never edits a supplier's numbers to make a check pass, never says an e-invoice "will be accepted": it says what was checked.</p></div>
+ <div class="card"><h3>Honest limits</h3><p>Offline only: it can't confirm a VAT number exists, find duplicates already sent, or check signatures. No currency conversion. Simplified invoices (FSM10) are not read.</p></div>
+</div>
+
+<div class="btns" style="margin-top:34px"><a class="btn solid" href="https://www.agensi.io/creators/muhammad-shahmeer" target="_blank" rel="noopener">Get it on Agensi · $12 ↗</a><a class="btn" href="https://github.com/m-shahmeer-kz/doc-to-data-extractor">GitHub ↗</a></div>
+<p class="sub">Made by <a href="https://m-shahmeer-kz.github.io/">Muhammad Shahmeer</a> · Data Science MSc, University of Naples Federico II · © 2026, all rights reserved.
+Public test files belong to their authors and are linked (with commit and hash), not copied.</p>
+</div></body></html>

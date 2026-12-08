@@ -1,0 +1,1 @@
+c0d5293440f326e8049be3adbf3928dfdaef933700a6d48c7c70b185b9a1182a  /home/claude/proj/docx/benchmarks/blind/sealed/labels.json

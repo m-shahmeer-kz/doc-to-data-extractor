@@ -1,0 +1,114 @@
+{
+  "fattura_avv_bianchi_12-2025.pdf": {
+    "supplier_name": "Studio Legale Avv. Laura Bianchi",
+    "supplier_vat_id": "IT08123450630",
+    "invoice_number": "12/2025",
+    "issue_date": "2025-03-05",
+    "due_date": "2025-04-04",
+    "currency": "EUR",
+    "net_total": "2340.00",
+    "vat_total": "514.80",
+    "total": "2854.80",
+    "withholding": "450.00",
+    "amount_due": "2404.80",
+    "iban": "IT49S0306903496100000012345",
+    "must_flag": [],
+    "traps": [
+      "cassa 4% is part of the VAT base",
+      "amount due is after the 20% withholding"
+    ]
+  },
+  "cloudhost_invoice_CH-88213.pdf": {
+    "supplier_name": "CloudHost, Inc.",
+    "supplier_vat_id": null,
+    "invoice_number": "CH-88213",
+    "issue_date": "2025-03-04",
+    "due_date": "2025-04-03",
+    "currency": "USD",
+    "net_total": "64.00",
+    "vat_total": "0.00",
+    "total": "64.00",
+    "must_flag": [],
+    "traps": [
+      "US date order: 03/04/2025 is 4 March"
+    ]
+  },
+  "Rechnung_2025-1187_Mayer.pdf": {
+    "supplier_name": "Bürotechnik Mayer GmbH",
+    "supplier_vat_id": "DE812345674",
+    "invoice_number": "2025-1187",
+    "issue_date": "2025-03-11",
+    "currency": "EUR",
+    "net_total": "523.59",
+    "vat_total": "86.19",
+    "total": "609.78",
+    "lines": 14,
+    "vat_breakdown": {
+      "19": [
+        "412.79",
+        "78.43"
+      ],
+      "7": [
+        "110.80",
+        "7.76"
+      ]
+    },
+    "must_flag": [
+      "supplier VAT ID DE812345674 fails its check digit (printed that way on the invoice)"
+    ],
+    "traps": [
+      "14 lines over 2 pages",
+      "'Übertrag' carry-forward row is not a line",
+      "two VAT rates"
+    ]
+  },
+  "scontrino_bar_toledo.jpg": {
+    "supplier_name": "Bar Caffè Toledo",
+    "supplier_vat_id": "IT09128731214",
+    "invoice_number": "0042-0117",
+    "issue_date": "2025-03-12",
+    "currency": "EUR",
+    "net_total": "6.73",
+    "vat_total": "0.67",
+    "total": "7.40",
+    "must_flag": [],
+    "traps": [
+      "prices include VAT",
+      "net is derived (7.40 - 0.67), not printed"
+    ]
+  },
+  "scansione_tipografia_vesuvio.pdf": {
+    "supplier_name": "Tipografia Vesuvio di Esposito Gennaro",
+    "supplier_vat_id": "IT07345120633",
+    "invoice_number": "88",
+    "issue_date": "2025-03-18",
+    "currency": "EUR",
+    "net_total": "175.00",
+    "vat_total": "38.50",
+    "total": "213.50",
+    "must_flag": [],
+    "traps": [
+      "no text layer (scan)"
+    ]
+  },
+  "IT04765430634_00031.xml": {
+    "sdi": "pass",
+    "total": "643.40",
+    "lines": 3
+  },
+  "IT04765430634_00032.xml.p7m": {
+    "sdi": "pass",
+    "total": "385.00",
+    "lines": 1
+  },
+  "IT04765430634_00033.xml": {
+    "sdi": "reject",
+    "code": "00422",
+    "why": "ImponibileImporto 200.00 but lines add up to 180.00"
+  },
+  "IT04765430634_00034.xml": {
+    "sdi": "reject",
+    "code": "00445",
+    "why": "generic Natura N2 without sub-code (N2.1 for art. 7-ter)"
+  }
+}

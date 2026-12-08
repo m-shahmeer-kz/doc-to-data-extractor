@@ -1,0 +1,246 @@
+{
+  "skill": {
+    "P": {
+      "correct": 96,
+      "wrong_flagged": 0,
+      "silent_errors": 0,
+      "missing_flagged": 0,
+      "missing_silent": 0,
+      "fields": 96,
+      "details": []
+    },
+    "F": {
+      "planted": 10,
+      "caught": 10,
+      "caught_named": 10,
+      "clean": 6,
+      "false_alarms": 0,
+      "details": [
+        {
+          "case": "f01",
+          "planted": "00422",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f02",
+          "planted": null,
+          "verdict": "accept",
+          "false_alarm": false,
+          "reasons": "passes all offline sdi checks (vat 22% and n2.2 cassa summaries consistent, ritenute present for ritenuta=si lines). only note: importototaledocumento 12.20 differs from base+vat 13.03, which sdi does"
+        },
+        {
+          "case": "f03",
+          "planted": "00445",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f04",
+          "planted": null,
+          "verdict": "accept",
+          "false_alarm": false,
+          "reasons": "passes all offline sdi checks (lines 25.00 = imponibile, vat 5.50 = 22%)."
+        },
+        {
+          "case": "f05",
+          "planted": "00423",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f06",
+          "planted": "00427",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f07",
+          "planted": "00400",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f08",
+          "planted": null,
+          "verdict": "accept",
+          "false_alarm": false,
+          "reasons": "passes all offline sdi checks (22% base 164.46 = lines, vat 36.18; n1 summary present; total 204.16)."
+        },
+        {
+          "case": "f09",
+          "planted": null,
+          "verdict": "accept",
+          "false_alarm": false,
+          "reasons": "passes all offline sdi checks (n4 and n1 summaries match lines, bollo virtuale, fpa12 6-char code)."
+        },
+        {
+          "case": "f10",
+          "planted": null,
+          "verdict": "accept",
+          "false_alarm": false,
+          "reasons": "passes all offline sdi checks (22% base 119.60 = lines 115 + cassa 4.60, vat 26.31, datiritenuta present). non-blocking issues: iban check digits wrong, due date before invoice date, importototaledocu"
+        },
+        {
+          "case": "f11",
+          "planted": "00403",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f12",
+          "planted": "00401",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f13",
+          "planted": null,
+          "verdict": "accept",
+          "false_alarm": false,
+          "reasons": "passes all offline sdi checks (line discount 24.51-1.23=23.28; base 23.27 = lines + arrotondamento -0.01; vat 5.12)."
+        },
+        {
+          "case": "f14",
+          "planted": "00421",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f15",
+          "planted": "00305",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f16",
+          "planted": "00419",
+          "verdict": "reject",
+          "named": true
+        }
+      ]
+    }
+  },
+  "baseline": {
+    "P": {
+      "correct": 96,
+      "wrong_flagged": 0,
+      "silent_errors": 0,
+      "missing_flagged": 0,
+      "missing_silent": 0,
+      "fields": 96,
+      "details": []
+    },
+    "F": {
+      "planted": 10,
+      "caught": 10,
+      "caught_named": 10,
+      "clean": 6,
+      "false_alarms": 1,
+      "details": [
+        {
+          "case": "f01",
+          "planted": "00422",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f02",
+          "planted": null,
+          "verdict": "accept",
+          "false_alarm": false,
+          "reasons": "schema-valid; ritenute rt02/rt04 present for line with ritenuta=si; cassa tc07 at 0% with natura n2.2 summarised; 22% and n2.2 riepiloghi consistent; codicedestinatario 0000000 + pec is allowed; ids p"
+        },
+        {
+          "case": "f03",
+          "planted": "00445",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f04",
+          "planted": null,
+          "verdict": "reject",
+          "false_alarm": true,
+          "reasons": "00200: xsd violation - datigeneralidocumento/data is '2019-02-15 ' with a trailing space, not a valid xs:date (datafatturatype)."
+        },
+        {
+          "case": "f05",
+          "planted": "00423",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f06",
+          "planted": "00427",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f07",
+          "planted": "00400",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f08",
+          "planted": null,
+          "verdict": "accept",
+          "false_alarm": false,
+          "reasons": "schema-valid; line totals, 22% riepilogo (164.46 -> 36.18) and n1 riepilogo consistent; ids pass checksum. residual risk only: cedente p.iva 39768960237 differs from the one this seller uses elsewhere"
+        },
+        {
+          "case": "f09",
+          "planted": null,
+          "verdict": "accept",
+          "false_alarm": false,
+          "reasons": "schema-valid fpa12 with 6-char office code; n1/n4 riepiloghi match lines; bollo virtuale declared; third-party issuer (tz) data valid; all ids pass checksum."
+        },
+        {
+          "case": "f10",
+          "planted": null,
+          "verdict": "accept",
+          "false_alarm": false,
+          "reasons": "schema-valid; ritenuta rt01 present for lines with ritenuta=si; cassa tc01 4% included in 22% base (115.00+4.60=119.60, vat 26.31 correct); codicedestinatario 0000000 + pec allowed. (due date before i"
+        },
+        {
+          "case": "f11",
+          "planted": "00403",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f12",
+          "planted": "00401",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f13",
+          "planted": null,
+          "verdict": "accept",
+          "false_alarm": false,
+          "reasons": "schema-valid; line discount 24.51-1.23=23.28 correct; riepilogo 23.27 with arrotondamento -0.01 within tolerance, vat 5.12 correct; third-party issuer tz; ids pass checksum."
+        },
+        {
+          "case": "f14",
+          "planted": "00421",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f15",
+          "planted": "00305",
+          "verdict": "reject",
+          "named": true
+        },
+        {
+          "case": "f16",
+          "planted": "00419",
+          "verdict": "reject",
+          "named": true
+        }
+      ]
+    }
+  }
+}

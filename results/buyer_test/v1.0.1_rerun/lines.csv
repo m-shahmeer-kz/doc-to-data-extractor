@@ -1,0 +1,32 @@
+﻿file;invoice_number;line;description;quantity;unit_price;vat_rate;natura;line_total
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;1;Kopierpapier A4 80g (500 Bl.);10,00;4,29;19,00;;42,90
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;2;Toner HP 59A schwarz;2,00;89,90;19,00;;179,80
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;3;Ordner breit blau;12,00;2,15;19,00;;25,80
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;4;Kugelschreiber Gel (10er);3,00;7,49;19,00;;22,47
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;5;Fachbuch Steuerrecht 2025;1,00;49,80;7,00;;49,80
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;6;Kalender 2025 Tisch;2,00;12,50;7,00;;25,00
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;7;Haftnotizen gelb (12er);4,00;5,95;19,00;;23,80
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;8;Etiketten 70x36 (2400);1,00;18,40;19,00;;18,40
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;9;USB-Stick 64 GB;5,00;8,99;19,00;;44,95
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;10;Zeitschrift Büro & Co. Abo;1,00;36,00;7,00;;36,00
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;11;Locher 40 Bl.;1,00;14,95;19,00;;14,95
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;12;Heftklammern 24/6 (5000);6,00;1,39;19,00;;8,34
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;13;Briefumschläge DL (100);3,00;6,80;19,00;;20,40
+inbox/Rechnung_2025-1187_Mayer.pdf;2025-1187;14;Whiteboard-Marker (4er);2,00;5,49;19,00;;10,98
+inbox/cloudhost_invoice_CH-88213.pdf;CH-88213;1;Pro plan (monthly);1,00;49,00;0,00;;49,00
+inbox/cloudhost_invoice_CH-88213.pdf;CH-88213;2;Extra storage 100 GB;3,00;5,00;0,00;;15,00
+inbox/fattura_avv_bianchi_12-2025.pdf;12/2025;1;Consulenza contrattuale;1,00;1500,00;22,00;;1500,00
+inbox/fattura_avv_bianchi_12-2025.pdf;12/2025;2;Redazione atti;3,00;250,00;22,00;;750,00
+inbox/scansione_tipografia_vesuvio.pdf;88;1;Biglietti da visita;500,00;0,09;22,00;;45,00
+inbox/scansione_tipografia_vesuvio.pdf;88;2;Roll-up 85x200 cm;2,00;65,00;22,00;;130,00
+inbox/scontrino_bar_toledo.jpg;0042-0117;1;CAFFE';2,00;1,20;10,00;;2,40
+inbox/scontrino_bar_toledo.jpg;0042-0117;2;CORNETTO;1,00;1,50;10,00;;1,50
+inbox/scontrino_bar_toledo.jpg;0042-0117;3;SPREMUTA;1,00;3,50;10,00;;3,50
+inbox/IT04765430634_00031.xml;31/2025;1;Fornitura caffè in grani kg;20,00;18,50;22,00;;370,00
+inbox/IT04765430634_00031.xml;31/2025;2;Cornetti assortiti;120,00;0,90;10,00;;108,00
+inbox/IT04765430634_00031.xml;31/2025;3;Noleggio macchina espresso marzo;1,00;60,00;22,00;;60,00
+inbox/IT04765430634_00032.xml.p7m;32/2025;1;Catering inaugurazione;1,00;350,00;10,00;;350,00
+inbox/IT04765430634_00033.xml;33/2025;1;Fornitura caffè in grani kg;8,00;18,50;22,00;;148,00
+inbox/IT04765430634_00033.xml;33/2025;2;Zucchero bustine (conf. 1000);2,00;16,00;22,00;;32,00
+inbox/IT04765430634_00034.xml;34/2025;1;Corso barista (formazione);1,00;250,00;0,00;N2;250,00
+inbox/IT04765430634_00034.xml;34/2025;2;Kit tazzine;1,00;40,00;22,00;;40,00

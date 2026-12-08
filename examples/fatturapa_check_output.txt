@@ -1,0 +1,9 @@
+inbox/IT04765430634_00031.xml: PASS  [TD01 n.31/2025 del 2025-03-20 EUR 643.40] -> .docdata/IT04765430634_00031.fatturapa.json
+inbox/IT04765430634_00032.xml.p7m: PASS  [TD01 n.32/2025 del 2025-03-21 EUR 385.00] -> .docdata/IT04765430634_00032.fatturapa.json
+inbox/IT04765430634_00033.xml: WOULD BE REJECTED  [TD01 n.33/2025 del 2025-03-24 EUR 244.00] -> .docdata/IT04765430634_00033.fatturapa.json
+  [REJECT 00422] body, rate 22.00%: ImponibileImporto 200.00 but lines + cassa + Arrotondamento at this rate = 180.00 (tolerance 1.00)
+inbox/IT04765430634_00034.xml: WOULD BE REJECTED  [TD01 n.34/2025 del 2025-03-25 EUR 298.80] -> .docdata/IT04765430634_00034.fatturapa.json
+  [REJECT 00445] body, line 1: generic Natura N2 is no longer accepted; replace it with the sub-code that matches the legal basis (N2.x), here and in DatiRiepilogo
+  [REJECT 00445] body, summary 0.00% N2: generic Natura N2 in DatiRiepilogo; use the same sub-code as the lines
+
+Not checked offline: whether a partita IVA / codice fiscale with a correct check digit exists in the tax registry (00301, 00305, 00306, 00311...), duplicates of an invoice already sent (00404, 00409), the digital signature and the file name rules (00001-00102).
